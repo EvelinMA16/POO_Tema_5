@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.evelinsystem.menuexcepciones.controller.TextoController">
+    <children>
+        <Label layoutX="172.0" layoutY="25.0" text="Validacion: Solo permite texto" textFill="#d91e1e">
+            <font>
+                <Font name="Baskerville Old Face" size="24.0" />
+            </font>
+        </Label>
+        <Label layoutX="69.0" layoutY="92.0" />
+        <Label layoutX="40.0" layoutY="116.0" text="Ingresa  solo texto" textFill="#c113bb">
+            <font>
+                <Font size="11.0" />
+            </font></Label>
+        <Label fx:id="lblresultado" layoutX="165.0" layoutY="200.0" prefHeight="18.0" prefWidth="167.0" textFill="#cf1212" />
+        <TextField fx:id="tftexto" layoutX="165.0" layoutY="112.0" />
+        <Button layoutX="252.0" layoutY="316.0" mnemonicParsing="false" onAction="#OnValidar" text="Agregar" textFill="#1b15df">
+
+            <font>
+                <Font name="Constantia" size="13.0" />
+            </font></Button>
+      <Button layoutX="490.0" layoutY="339.0" mnemonicParsing="false" onAction="#Onregresar" text="Regresar" />
+    </children>
+</AnchorPane>

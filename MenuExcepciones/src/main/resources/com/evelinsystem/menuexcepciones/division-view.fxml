@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.evelinsystem.menuexcepciones.controller.DivisionController">
+    <children>
+        <Label layoutX="270.0" layoutY="26.0" prefHeight="31.0" prefWidth="87.0" text="Division" textFill="#b40909">
+            <font>
+                <Font size="21.0" />
+            </font>
+        </Label>
+        <Label layoutX="52.0" layoutY="91.0" text="Numero 1" textFill="#109aea" />
+        <Label layoutX="52.0" layoutY="167.0" text="Numero 2" textFill="#16abe1" />
+        <TextField fx:id="tfnumero1" layoutX="135.0" layoutY="87.0" />
+        <TextField fx:id="tfnumero2" layoutX="136.0" layoutY="163.0" />
+        <Button layoutX="260.0" layoutY="324.0" mnemonicParsing="false" onAction="#Onagregar" text="Dividir" textFill="#bf129f">
+            <font>
+                <Font size="19.0" />
+            </font></Button>
+        <Label fx:id="lblresultado" layoutX="65.0" layoutY="228.0" prefHeight="46.0" prefWidth="282.0" textFill="#b70909" />
+      <Button layoutX="475.0" layoutY="331.0" mnemonicParsing="false" onAction="#Onregresar" text="Regresar" />
+    </children>
+</AnchorPane>

@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\edades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:edades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\division.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:division.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\edades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:edades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\numeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:numeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\numeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:numeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\archivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:archivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\texto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:texto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\archivo.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:archivo.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\division.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:division.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\division.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:division.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\menuexcepciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:menuexcepciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\archivo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:archivo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|c:\\users\\neyvi\\source\\repos\\menuprincipal\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{474DFB4F-0B1D-E61C-4B86-B181524F1CD9}|MenuExcepciones.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAIA4wBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:15:30.609Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Numeros.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Numeros.cs",
+              "RelativeDocumentMoniker": "Numeros.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Numeros.cs",
+              "RelativeToolTip": "Numeros.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T23:00:06.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edades.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Edades.cs",
+              "RelativeDocumentMoniker": "Edades.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Edades.cs",
+              "RelativeToolTip": "Edades.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:27:34.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Division.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.cs",
+              "RelativeDocumentMoniker": "Division.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Division.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:22:52.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T23:54:29.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Numeros.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Numeros.cs",
+              "RelativeDocumentMoniker": "Numeros.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Numeros.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Numeros.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T23:32:46.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edades.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Edades.cs",
+              "RelativeDocumentMoniker": "Edades.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Edades.cs [Design]",
+              "RelativeToolTip": "Edades.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T23:53:36.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Archivo.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.cs",
+              "RelativeDocumentMoniker": "Archivo.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.cs",
+              "RelativeToolTip": "Archivo.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:36:11.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Texto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Texto.cs",
+              "RelativeDocumentMoniker": "Texto.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Texto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Texto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:16:54.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Archivo.resx",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.resx",
+              "RelativeDocumentMoniker": "Archivo.resx",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.resx",
+              "RelativeToolTip": "Archivo.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-04T22:14:56.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Division.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.Designer.cs",
+              "RelativeDocumentMoniker": "Division.Designer.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.Designer.cs",
+              "RelativeToolTip": "Division.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:14:51.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Division.resx",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.resx",
+              "RelativeDocumentMoniker": "Division.resx",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Division.resx",
+              "RelativeToolTip": "Division.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-04T22:14:49.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:28:56.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuExcepciones.csproj",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\MenuExcepciones.csproj",
+              "RelativeDocumentMoniker": "MenuExcepciones.csproj",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\MenuExcepciones.csproj",
+              "RelativeToolTip": "MenuExcepciones.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T01:23:13.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Archivo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.Designer.cs",
+              "RelativeDocumentMoniker": "Archivo.Designer.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Archivo.Designer.cs",
+              "RelativeToolTip": "Archivo.Designer.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAjwFsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:41:54.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:02:37.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\neyvi\\source\\repos\\MenuPrincipal\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-24T00:02:39.174Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
